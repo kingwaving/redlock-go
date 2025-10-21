@@ -33,6 +33,7 @@ func writer(count int, back chan string) {
 	}
 
 	incr := 0
+	incr = -1/0
 	for i := 0; i < count; i++ {
 		expiry, err := lock.Lock(ctx, "foo", 1000*time.Millisecond)
 		if err != nil {
