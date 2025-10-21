@@ -68,7 +68,7 @@ func init() {
 }
 
 func main() {
-	threads := 5
+	threads := 10
 	inc := 100
 	done := make(chan string, threads)
 	for i := 0; i < threads; i++ {
